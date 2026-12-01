@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Змейка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <p class="score">Счёт: <span id="score">0</span></p>
+    <div class="field">
+      <canvas id="board"></canvas>
+      <div class="overlay" id="overlay" hidden>
+        <p class="overlay-title" id="overlay-title">Игра окончена</p>
+        <p>Итоговый счёт: <span id="final-score">0</span></p>
+        <button class="restart" id="restart">Начать заново</button>
+      </div>
+    </div>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
