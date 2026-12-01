@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simon</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="game">
+    <p class="level">Уровень: <span id="level">0</span></p>
+    <div class="board" id="board">
+      <button class="pad pad-0" data-index="0" aria-label="Зелёная" disabled></button>
+      <button class="pad pad-1" data-index="1" aria-label="Красная" disabled></button>
+      <button class="pad pad-2" data-index="2" aria-label="Жёлтая" disabled></button>
+      <button class="pad pad-3" data-index="3" aria-label="Синяя" disabled></button>
+    </div>
+    <p class="message" id="message">Нажмите «Старт»</p>
+    <button class="start" id="start">Старт</button>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
